@@ -1,3 +1,5 @@
+In PLAT-103, you used kubectl apply to create a ServiceBackend resource and watched Crossplane reconcile and self-heal its composed resources. In real platform engineering, developers and platform engineers rarely run manual kubectl apply commands against production—instead, Git is the single source of truth, and a GitOps controller continuously pulls desired state from Git into the cluster.
+
 # 🚀 PLAT-104: GitOps Delivery & ArgoCD
 
 > **How to Use This File in Notion:**
