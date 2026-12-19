@@ -1,3 +1,24 @@
+This completes the three-layer architecture:
+
+Backstage (Portal / UI): Self-service catalog and Software Templates for developers.
+
+ArgoCD (GitOps Delivery): Watches Git and syncs developer-requested manifests into the cluster.
+
+Crossplane (Control Plane): Reconciles those high-level API objects (ServiceBackend) into actual infrastructure and Kubernetes resources.
+
+How the End-to-End Flow Connects (PLAT-105)
+When a developer clicks "Create Service" in Backstage and fills in the 5-field ServiceBackend form (name, namespace, environment, size, enableReceiptsBucket):
+
+Backstage's Scaffolder renders a YAML template with those inputs.
+
+It opens a Pull Request (or commits directly) to your GitOps repo.
+
+ArgoCD detects the new commit and syncs the ServiceBackend CR into the target namespace (payments-team).
+
+Crossplane runs function-python and provisions the Object and ConfigMap (or cloud) resources automatically.
+
+
+
 # 🖥️ PLAT-105: Internal Developer Portal (Backstage UI)
 
 > **How to Use This File in Notion:**
