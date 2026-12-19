@@ -1,12 +1,12 @@
 This completes the three-layer architecture:
 
-Backstage (Portal / UI): Self-service catalog and Software Templates for developers.
+> 1. Backstage (Portal / UI): Self-service catalog and Software Templates for developers.
 
-ArgoCD (GitOps Delivery): Watches Git and syncs developer-requested manifests into the cluster.
+> 2. ArgoCD (GitOps Delivery): Watches Git and syncs developer-requested manifests into the cluster.
 
-Crossplane (Control Plane): Reconciles those high-level API objects (ServiceBackend) into actual infrastructure and Kubernetes resources.
+> 3. Crossplane (Control Plane): Reconciles those high-level API objects (ServiceBackend) into actual infrastructure and Kubernetes resources.
 
-How the End-to-End Flow Connects (PLAT-105)
+#How the End-to-End Flow Connects (PLAT-105)
 When a developer clicks "Create Service" in Backstage and fills in the 5-field ServiceBackend form (name, namespace, environment, size, enableReceiptsBucket):
 
 Backstage's Scaffolder renders a YAML template with those inputs.
