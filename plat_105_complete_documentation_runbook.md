@@ -9,13 +9,13 @@ This completes the three-layer architecture:
 #How the End-to-End Flow Connects (PLAT-105)
 When a developer clicks "Create Service" in Backstage and fills in the 5-field ServiceBackend form (name, namespace, environment, size, enableReceiptsBucket):
 
-Backstage's Scaffolder renders a YAML template with those inputs.
+* Backstage's Scaffolder renders a YAML template with those inputs.
 
-It opens a Pull Request (or commits directly) to your GitOps repo.
+* It opens a Pull Request (or commits directly) to your GitOps repo.
 
-ArgoCD detects the new commit and syncs the ServiceBackend CR into the target namespace (payments-team).
+* ArgoCD detects the new commit and syncs the ServiceBackend CR into the target namespace (payments-team).
 
-Crossplane runs function-python and provisions the Object and ConfigMap (or cloud) resources automatically.
+* Crossplane runs function-python and provisions the Object and ConfigMap (or cloud) resources automatically.
 
 
 
